@@ -1,5 +1,5 @@
 <nav class="site-nav" aria-label="Primary">
-  <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}<span class="brand__dot">.</span></a>
+  <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }} <span class="brand__dot">.</span></a>
   <ul class="site-nav__links">
     <li><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="is-active"{% endif %}>Home</a></li>
     <li><a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog' %} class="is-active"{% endif %}>Blog</a></li>

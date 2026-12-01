@@ -75,9 +75,6 @@ a:hover { text-decoration-color: var(--accent-blue); }
   padding: 0.875rem 1.5rem;
 }
 .brand {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 0.4rem;
   font-family: "Solway", Georgia, serif;
   font-weight: 500;
   font-size: 1.5rem;
@@ -88,6 +85,10 @@ a:hover { text-decoration-color: var(--accent-blue); }
 }
 .brand__dot,
 .cw-dot { color: var(--accent-blue); font-weight: 600; }
+.cw-dot {
+  letter-spacing: 0;
+  margin-left: 0.08em;
+}
 .site-nav__links {
   list-style: none; padding: 0; margin: 0;
   display: flex; gap: 1.5rem;
